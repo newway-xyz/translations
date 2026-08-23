@@ -1,5 +1,5 @@
 {
-    "version": 6,
+    "version": 10,
     "default_lang": "en_US",
     "translations": {
         "en_US": {
@@ -21,6 +21,30 @@
         "zh_TW": {
             "name": "中文 (繁體)",
             "file": "zh_TW.json"
+        },
+        "ru_RU": {
+            "name": "Русский",
+            "file": "ru_RU.json"
+        },
+        "de_DE": {
+            "name": "Deutsch",
+            "file": "de_DE.json"
+        },
+        "fr_FR": {
+            "name": "Français",
+            "file": "fr_FR.json"
+        },
+        "pl_PL": {
+            "name": "Polski",
+            "file": "pl_PL.json"
+        },
+        "tr_TR": {
+            "name": "Türkçe",
+            "file": "tr_TR.json"
+        },
+        "it_IT": {
+            "name": "Italiano",
+            "file": "it_IT.json"
         }
     }
 }
