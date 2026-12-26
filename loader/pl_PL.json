@@ -205,6 +205,12 @@
 
     "ERROR_INVALID_CREDS": "Nieprawidłowe dane logowania",
     "ERROR_LOGIN_FAILED": "Logowanie nie powiodło się",
+    "ERROR_LOGIN_INVALID_INPUT": "Sprawdź, czy adres e-mail jest poprawny, i wpisz hasło.",
+    "ERROR_LOGIN_THROTTLED": "Zbyt wiele prób. Odczekaj minutę i spróbuj ponownie.",
+    "ERROR_LOGIN_CONNECTION": "Nie można połączyć się z serwerem. Sprawdź połączenie z internetem i spróbuj ponownie.",
+    "ERROR_LOGIN_BLOCKED": "Dostęp do serwera został zablokowany w tym połączeniu. Spróbuj innej sieci lub VPN.",
+    "ERROR_IMAGE_TAMPERED": "Nie udało się zweryfikować pliku loadera. Pobierz go ponownie z panelu.",
+    "ERROR_SERVER_UNAVAILABLE": "Serwer jest tymczasowo niedostępny. Spróbuj ponownie za kilka minut.",
     "ERROR_NO_SAVED_CREDS": "Brak zapisanych danych logowania",
     "ERROR_NO_ACTIVE_PLAN": "Do Twojego konta nie jest przypisany żaden plan. Sprawdź panel użytkownika.",
     "ERROR_HWID_MISMATCH": "Identyfikator sprzętu nie jest zgodny z identyfikatorem przypisanym do konta. Przed zalogowaniem zresetuj HWID w panelu użytkownika.",

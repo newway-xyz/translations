@@ -205,6 +205,12 @@
 
     "ERROR_INVALID_CREDS": "凭据无效",
     "ERROR_LOGIN_FAILED": "登录失败",
+    "ERROR_LOGIN_INVALID_INPUT": "请检查邮箱是否填写正确，并输入密码。",
+    "ERROR_LOGIN_THROTTLED": "尝试次数过多。请等待一分钟后重试。",
+    "ERROR_LOGIN_CONNECTION": "无法连接到服务器。请检查网络后重试。",
+    "ERROR_LOGIN_BLOCKED": "当前网络无法访问我们的服务器。请尝试其他网络或 VPN。",
+    "ERROR_IMAGE_TAMPERED": "无法验证加载器文件。请从面板重新下载。",
+    "ERROR_SERVER_UNAVAILABLE": "服务器暂时不可用。请几分钟后重试。",
     "ERROR_NO_SAVED_CREDS": "没有已保存的凭据",
     "ERROR_BATTLEYE_RUNNING": "注入前请先关闭 BattlEye",
     "ERROR_GAME_NOT_RUNNING": "游戏未运行",

@@ -205,6 +205,12 @@
 
     "ERROR_INVALID_CREDS": "Geçersiz kimlik bilgileri",
     "ERROR_LOGIN_FAILED": "Oturum açılamadı",
+    "ERROR_LOGIN_INVALID_INPUT": "E-postanızın doğru yazıldığını kontrol edin ve şifrenizi girin.",
+    "ERROR_LOGIN_THROTTLED": "Çok fazla deneme yapıldı. Bir dakika bekleyip tekrar deneyin.",
+    "ERROR_LOGIN_CONNECTION": "Sunucuya bağlanılamadı. İnternet bağlantınızı kontrol edip tekrar deneyin.",
+    "ERROR_LOGIN_BLOCKED": "Bu bağlantıda sunucumuza erişim engellendi. Başka bir ağ veya VPN deneyin.",
+    "ERROR_IMAGE_TAMPERED": "Loader dosyası doğrulanamadı. Panelden yeniden indirin.",
+    "ERROR_SERVER_UNAVAILABLE": "Sunucu geçici olarak kullanılamıyor. Birkaç dakika sonra tekrar deneyin.",
     "ERROR_NO_SAVED_CREDS": "Kayıtlı kimlik bilgisi yok",
     "ERROR_NO_ACTIVE_PLAN": "Hesabınıza bağlı bir plan yok. Kontrol panelinizi inceleyin.",
     "ERROR_HWID_MISMATCH": "Donanım kimliği, hesabınızdaki kimlikle eşleşmiyor. Oturum açmadan önce HWID'nizi kontrol panelinden sıfırlayın.",
