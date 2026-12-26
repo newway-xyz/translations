@@ -205,6 +205,12 @@
 
     "ERROR_INVALID_CREDS": "Identifiants incorrects",
     "ERROR_LOGIN_FAILED": "Échec de la connexion",
+    "ERROR_LOGIN_INVALID_INPUT": "Vérifiez que votre e-mail est correctement écrit et saisissez votre mot de passe.",
+    "ERROR_LOGIN_THROTTLED": "Trop de tentatives. Attendez une minute et réessayez.",
+    "ERROR_LOGIN_CONNECTION": "Impossible de se connecter au serveur. Vérifiez votre connexion internet et réessayez.",
+    "ERROR_LOGIN_BLOCKED": "L’accès à notre serveur a été bloqué sur cette connexion. Essayez un autre réseau ou un VPN.",
+    "ERROR_IMAGE_TAMPERED": "Le fichier du loader n’a pas pu être vérifié. Téléchargez-le à nouveau depuis le tableau de bord.",
+    "ERROR_SERVER_UNAVAILABLE": "Le serveur est temporairement indisponible. Réessayez dans quelques minutes.",
     "ERROR_NO_SAVED_CREDS": "Aucun identifiant enregistré",
     "ERROR_NO_ACTIVE_PLAN": "Aucune formule n'est associée à ton compte. Consulte ton tableau de bord.",
     "ERROR_HWID_MISMATCH": "L'identifiant matériel ne correspond pas à celui de ton compte. Réinitialise ton HWID depuis le tableau de bord avant de te connecter.",

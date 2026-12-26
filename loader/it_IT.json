@@ -205,6 +205,12 @@
 
     "ERROR_INVALID_CREDS": "Credenziali non valide",
     "ERROR_LOGIN_FAILED": "Accesso non riuscito",
+    "ERROR_LOGIN_INVALID_INPUT": "Controlla che l’email sia scritta correttamente e inserisci la password.",
+    "ERROR_LOGIN_THROTTLED": "Troppi tentativi. Attendi un minuto e riprova.",
+    "ERROR_LOGIN_CONNECTION": "Impossibile connettersi al server. Controlla la connessione a internet e riprova.",
+    "ERROR_LOGIN_BLOCKED": "L’accesso al server è stato bloccato su questa connessione. Prova un’altra rete o una VPN.",
+    "ERROR_IMAGE_TAMPERED": "Impossibile verificare il file del loader. Scaricalo di nuovo dalla dashboard.",
+    "ERROR_SERVER_UNAVAILABLE": "Il server è temporaneamente non disponibile. Riprova tra qualche minuto.",
     "ERROR_NO_SAVED_CREDS": "Nessuna credenziale salvata",
     "ERROR_NO_ACTIVE_PLAN": "Il tuo account non ha alcun piano associato. Controlla la dashboard.",
     "ERROR_HWID_MISMATCH": "L'ID hardware non corrisponde a quello associato al tuo account. Reimposta il tuo HWID dalla dashboard prima di accedere.",

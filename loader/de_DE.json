@@ -205,6 +205,12 @@
 
     "ERROR_INVALID_CREDS": "Ungültige Anmeldedaten",
     "ERROR_LOGIN_FAILED": "Anmeldung fehlgeschlagen",
+    "ERROR_LOGIN_INVALID_INPUT": "Prüfe, ob deine E-Mail-Adresse richtig geschrieben ist, und gib dein Passwort ein.",
+    "ERROR_LOGIN_THROTTLED": "Zu viele Versuche. Warte eine Minute und versuche es erneut.",
+    "ERROR_LOGIN_CONNECTION": "Verbindung zum Server nicht möglich. Prüfe deine Internetverbindung und versuche es erneut.",
+    "ERROR_LOGIN_BLOCKED": "Der Zugriff auf unseren Server wurde über diese Verbindung blockiert. Versuche ein anderes Netzwerk oder ein VPN.",
+    "ERROR_IMAGE_TAMPERED": "Die Loader-Datei konnte nicht überprüft werden. Lade sie erneut über das Dashboard herunter.",
+    "ERROR_SERVER_UNAVAILABLE": "Der Server ist vorübergehend nicht verfügbar. Versuche es in ein paar Minuten erneut.",
     "ERROR_NO_SAVED_CREDS": "Keine gespeicherten Anmeldedaten",
     "ERROR_NO_ACTIVE_PLAN": "Deinem Konto ist kein Tarif zugeordnet. Überprüfe dein Dashboard.",
     "ERROR_HWID_MISMATCH": "Die Hardware-ID stimmt nicht mit der in deinem Konto überein. Setze deine HWID vor der Anmeldung über das Dashboard zurück.",

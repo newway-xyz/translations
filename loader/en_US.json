@@ -205,6 +205,12 @@
 
     "ERROR_INVALID_CREDS": "Invalid credentials",
     "ERROR_LOGIN_FAILED": "Login failed",
+    "ERROR_LOGIN_INVALID_INPUT": "Check that your email is written correctly and enter your password.",
+    "ERROR_LOGIN_THROTTLED": "Too many attempts. Wait a minute and try again.",
+    "ERROR_LOGIN_CONNECTION": "Could not connect to the server. Check your internet and try again.",
+    "ERROR_LOGIN_BLOCKED": "Access to our server was blocked on this connection. Try another network or a VPN.",
+    "ERROR_IMAGE_TAMPERED": "The loader file could not be verified. Download it again from the dashboard.",
+    "ERROR_SERVER_UNAVAILABLE": "Server is temporarily unavailable. Try again in a few minutes.",
     "ERROR_NO_SAVED_CREDS": "No saved credentials",
     "ERROR_BATTLEYE_RUNNING": "Close BattlEye before injecting",
     "ERROR_GAME_NOT_RUNNING": "Game is not running",

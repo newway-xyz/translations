@@ -205,6 +205,12 @@
 
     "ERROR_INVALID_CREDS": "Credenciais inválidas",
     "ERROR_LOGIN_FAILED": "Falha no login",
+    "ERROR_LOGIN_INVALID_INPUT": "Confira se o email está escrito corretamente e digite sua senha.",
+    "ERROR_LOGIN_THROTTLED": "Muitas tentativas. Aguarde um minuto e tente de novo.",
+    "ERROR_LOGIN_CONNECTION": "Não foi possível conectar ao servidor. Verifique sua internet e tente de novo.",
+    "ERROR_LOGIN_BLOCKED": "O acesso ao servidor foi bloqueado nesta conexão. Tente outra rede ou uma VPN.",
+    "ERROR_IMAGE_TAMPERED": "Não foi possível verificar o arquivo do loader. Baixe-o novamente pelo painel.",
+    "ERROR_SERVER_UNAVAILABLE": "Servidor temporariamente indisponível. Tente de novo em alguns minutos.",
     "ERROR_NO_SAVED_CREDS": "Sem credenciais salvas",
     "ERROR_BATTLEYE_RUNNING": "Feche o BattlEye antes de injetar",
     "ERROR_GAME_NOT_RUNNING": "O jogo não está rodando",
